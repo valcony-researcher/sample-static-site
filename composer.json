@@ -3,7 +3,7 @@
   "description": "sample static app",
   "version": "1.0.0",
   "require": {
-    "acme/hello-plugin": "^1.0"
+    "acme/hello-plugin": "^1.1"
   },
   "repositories": [
     {
