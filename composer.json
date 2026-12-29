@@ -1,6 +1,7 @@
 {
   "name": "acme/sample-app",
   "description": "sample static app",
+  "version": "1.0.0",
   "require": {
     "acme/hello-plugin": "^1.0"
   },
@@ -8,7 +9,9 @@
     {
       "type": "path",
       "url": "plugins/hello-plugin",
-      "options": {"symlink": false}
+      "options": {
+        "symlink": false
+      }
     }
   ],
   "config": {
