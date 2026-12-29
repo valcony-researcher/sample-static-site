@@ -7,11 +7,8 @@
   },
   "repositories": [
     {
-      "type": "path",
-      "url": "plugins/hello-plugin",
-      "options": {
-        "symlink": false
-      }
+      "type": "artifact",
+      "url": "artifacts"
     }
   ],
   "config": {
